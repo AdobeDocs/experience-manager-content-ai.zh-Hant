@@ -17,9 +17,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: fb7ec4db1f4d90acc88b594de4c3e4ca720be2df
-workflow-type: ht
-source-wordcount: '1458'
+source-git-commit: 35b7b1df6d1a050979dd0f79429540cb054ef32e
+workflow-type: tm+mt
+source-wordcount: '1437'
 ht-degree: 100%
 ---
 
@@ -124,9 +124,6 @@ AEM Content AI 搜尋是 [!DNL AEM] 核心元件，讓訪客直接從頁面搜�
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497308)
 
->[!NOTE]
->
->生成式搜尋功能需透過 AI SKU 單獨購買。 請聯絡您的 Adobe 銷售代表，為您的帳戶啟用這項功能。
 
 ### 先決條件 {#gensearch-prerequisites}
 
